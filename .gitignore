@@ -1,0 +1,24 @@
+# Simulation outputs
+*.vcd
+*.fst
+*.vvp
+*.wlf
+*.log
+
+# Firmware build outputs
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+
+# Generated build directories
+/build/
+/sim/results/
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
